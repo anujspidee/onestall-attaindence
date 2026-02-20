@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/drsan/attaindence-app/src/app/dashboard/page.js"],"sourcesContent":["\"use client\"\r\nimport React from 'react'\r\nimport { useTheme } from 'next-themes'\r\nimport { useEffect } from 'react'\r\n\r\nfunction Dashboard() {\r\n    const { setTheme } = useTheme('light')\r\n\r\n  useEffect(() => {\r\n    setTheme('light')\r\n  },[])\r\n\r\n\r\n\r\n  return (\r\n    <div> Dashboard page</div>\r\n    \r\n  )\r\n}\r\n\r\nexport default Dashboard"],"names":[],"mappings":";;;;;AACA;AACA;AAFA;;;;;AAKA,SAAS;IACL,MAAM,EAAE,QAAQ,EAAE,GAAG,IAAA,4JAAQ,EAAC;IAEhC,IAAA,kNAAS,EAAC;QACR,SAAS;IACX,GAAE,EAAE;IAIJ,qBACE,8OAAC;kBAAI;;;;;;AAGT;uCAEe"}}]
+}

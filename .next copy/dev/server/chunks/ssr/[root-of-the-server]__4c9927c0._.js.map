@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 22, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/drsan/attaindence-app/src/app/dashboard/page.js"],"sourcesContent":["import React from 'react'\r\nimport {useTheme} from 'next-themes'\r\n\r\nfunction dashboard() {\r\n    const {setTheme}= useTheme()\r\n  return (\r\n    <div>page</div>\r\n  )\r\n}\r\n\r\nexport default dashboard"],"names":[],"mappings":";;;;;AAAA;AACA;;;;AAEA,SAAS;IACL,MAAM,EAAC,QAAQ,EAAC,GAAE,IAAA,4JAAQ;IAC5B,qBACE,8OAAC;kBAAI;;;;;;AAET;uCAEe"}}]
+}

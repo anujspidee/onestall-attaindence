@@ -1,0 +1,21 @@
+{
+  "node": {
+    "00aaa3277aacb5f6c7f4752b5684e57ec88eacf9c5": {
+      "workers": {
+        "app/dashboard/employee/page": {
+          "moduleId": "[project]/.next-internal/server/app/dashboard/employee/page/actions.js { ACTIONS_MODULE0 => \"[project]/node_modules/@kinde-oss/kinde-auth-nextjs/dist/src/session/refreshTokensServerAction.es.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "refreshTokensServerAction",
+          "filename": "node_modules/@kinde-oss/kinde-auth-nextjs/dist/src/session/refreshTokensServerAction.es.js"
+        }
+      },
+      "layer": {
+        "app/dashboard/employee/page": "action-browser"
+      },
+      "filename": "node_modules/@kinde-oss/kinde-auth-nextjs/dist/src/session/refreshTokensServerAction.es.js",
+      "exportedName": "refreshTokensServerAction"
+    }
+  },
+  "edge": {},
+  "encryptionKey": "FS39F50glBMJq2vUqagT6AAWamWlouiNJe2aafsMteo="
+}

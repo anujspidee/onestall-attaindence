@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 16, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/middleware.js"],"sourcesContent":["import { NextResponse } from 'next/server'\r\nimport { getKindeServerSession } from \"@kinde-oss/kinde-auth-nextjs/server\";\r\n \r\n// This function can be marked `async` if using `await` inside\r\nexport async function middleware(request) {\r\n\r\n    const {isAuthenticated} = getKindeServerSession();\r\n\r\n    if(!( await isAuthenticated())){\r\n    return NextResponse.redirect(new URL('/api/auth/login?post_login_redirect_url=/dashboard', request.url))\r\n    }\r\n}\r\n \r\n// See \"Matching Paths\" below to learn more\r\nexport const config = {\r\n  matcher: '/dashboard/:path*',\r\n}"],"names":[],"mappings":";;;;;;AAAA;AAAA;AACA;AAAA;;;AAGO,eAAe,WAAW,OAAO;IAEpC,MAAM,EAAC,eAAe,EAAC,GAAG,IAAA,uRAAqB;IAE/C,IAAG,CAAG,MAAM,mBAAmB;QAC/B,OAAO,gMAAY,CAAC,QAAQ,CAAC,IAAI,IAAI,sDAAsD,QAAQ,GAAG;IACtG;AACJ;AAGO,MAAM,SAAS;IACpB,SAAS;AACX"}}]
+}

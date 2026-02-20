@@ -1,0 +1,38 @@
+{
+  "sorted_middleware": [],
+  "middleware": {
+    "/": {
+      "files": [
+        "server/edge/chunks/node_modules_next_dist_1c80e5cb._.js",
+        "server/edge/chunks/node_modules_@kinde-oss_kinde-auth-nextjs_dist_142ab4db._.js",
+        "server/edge/chunks/node_modules_@kinde_jwt-validator_dist_35152f18._.js",
+        "server/edge/chunks/node_modules_@kinde-oss_kinde-typescript-sdk_dist_models_9aba059f._.js",
+        "server/edge/chunks/node_modules_@kinde-oss_kinde-typescript-sdk_dist_apis_e27fc511._.js",
+        "server/edge/chunks/node_modules_@kinde-oss_kinde-typescript-sdk_dist_sdk_b093ec72._.js",
+        "server/edge/chunks/node_modules_@kinde-oss_kinde-typescript-sdk_dist_6cc53def._.js",
+        "server/edge/chunks/node_modules_b7588574._.js",
+        "server/edge/chunks/[root-of-the-server]__140a91e5._.js",
+        "server/edge/chunks/turbopack-node_modules_next_dist_esm_build_templates_edge-wrapper_2cf9b2ce.js"
+      ],
+      "name": "middleware",
+      "page": "/",
+      "matchers": [
+        {
+          "regexp": "/:nextData(_next/data/[^/]{1,})?/dashboard/:path*{(\\\\.json)}?",
+          "originalSource": "/dashboard/:path*"
+        }
+      ],
+      "wasm": [],
+      "assets": [],
+      "env": {
+        "__NEXT_BUILD_ID": "development",
+        "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "FS39F50glBMJq2vUqagT6AAWamWlouiNJe2aafsMteo=",
+        "__NEXT_PREVIEW_MODE_ID": "f3ccaed0fac01474cfbd633707e17a1e",
+        "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "bbe0d145a1c33b7c00bb76b53e4b1fa8d65c42c77460b11ca187b0ae1cebd66b",
+        "__NEXT_PREVIEW_MODE_SIGNING_KEY": "7d21aab051d6857dd08618733ae38908a24545bab1e162ca36481e6ad31bab2f"
+      }
+    }
+  },
+  "instrumentation": null,
+  "functions": {}
+}

@@ -1,0 +1,1395 @@
+[00:00:06.634] Server  LOG     ✓ Ready in 5.4s
+[00:00:09.706] Server  LOG     ○ Compiling /dashboard/employee ...
+[00:00:15.693] Server  ERROR   Each child in a list should have a unique "key" prop.
+
+Check the render method of `SideNav`. See https://react.dev/link/warning-keys for more information.
+[00:00:16.688] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:16.949] Browser ERROR   Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
+
+Check the render method of `div`.  It was passed a child from SideNav.
+[00:00:16.949] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/dashboard..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.js">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html
+                          lang="en"
+-                         className="light"
+-                         style={{color-scheme:"light"}}
+                        >
+                          ...
+                            <LinkComponent href="/dashboard">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                  ...
+
+[00:11:56.681] Server  ERROR   Each child in a list should have a unique "key" prop.
+
+Check the render method of `SideNav`. See https://react.dev/link/warning-keys for more information.
+[00:11:57.124] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:11:57.459] Browser ERROR   Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
+
+Check the render method of `div`.  It was passed a child from SideNav.
+[00:11:57.460] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/dashboard..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.js">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html
+                          lang="en"
+-                         className="light"
+-                         style={{color-scheme:"light"}}
+                        >
+                          ...
+                            <LinkComponent href="/dashboard">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                  ...
+
+[00:20:35.481] Server  ERROR   ⨯ ReferenceError: person is not defined
+[00:20:35.504] Server  LOG     ✓ Compiled in 8.9s
+[00:20:37.965] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:20:38.409] Browser ERROR   uncaughtError: ReferenceError: person is not defined
+[00:20:51.309] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:20:51.740] Server  ERROR   Each child in a list should have a unique "key" prop.
+
+Check the render method of `SideNav`. See https://react.dev/link/warning-keys for more information.
+[00:20:51.781] Server  LOG     ✓ Compiled in 155ms
+[00:20:52.086] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:20:53.068] Browser ERROR   Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
+
+Check the render method of `div`.  It was passed a child from SideNav.
+[00:20:53.068] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/dashboard..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.js">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html
+                          lang="en"
+-                         className="light"
+-                         style={{color-scheme:"light"}}
+                        >
+                          ...
+                            <LinkComponent href="/dashboard">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                  ...
+
+[00:22:55.229] Server  LOG     ✓ Compiled in 172ms
+[00:22:56.470] Browser ERROR   uncaughtError: InvalidCharacterError: Failed to execute 'createElement' on 'Document': The tag name provided ('./employee.svg') is not a valid name.
+[00:23:01.141] Server  ERROR   Each child in a list should have a unique "key" prop.
+
+Check the render method of `SideNav`. See https://react.dev/link/warning-keys for more information.
+[00:23:01.852] Server  ERROR   ⨯ Error: Invalid tag: ./employee.svg
+[00:23:02.693] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:23:03.201] Browser ERROR   Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
+
+Check the render method of `div`.  It was passed a child from SideNav.
+[00:23:03.201] Browser ERROR   uncaughtError: InvalidCharacterError: Failed to execute 'createElement' on 'Document': The tag name provided ('./employee.svg') is not a valid name.
+[00:23:04.903] Server  ERROR   Each child in a list should have a unique "key" prop.
+
+Check the render method of `SideNav`. See https://react.dev/link/warning-keys for more information.
+[00:23:05.221] Server  ERROR   ⨯ Error: Invalid tag: ./employee.svg
+[00:23:05.589] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:23:05.798] Browser ERROR   Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
+
+Check the render method of `div`.  It was passed a child from SideNav.
+[00:23:05.799] Browser ERROR   uncaughtError: InvalidCharacterError: Failed to execute 'createElement' on 'Document': The tag name provided ('./employee.svg') is not a valid name.
+[00:24:37.610] Server  LOG     ✓ Compiled in 2.2s
+[00:24:38.061] Browser ERROR   ./src/app/dashboard/_components/SideNav.jsx:7:9
+Parsing ecmascript source code failed
+   5 | import Image from 'next/image'
+   6 | import Link from 'next/link'
+>  7 | import {"/employee.svg"} from '@/assets/icons';
+     |         ^^^^^^^^^^^^^^^
+   8 |
+   9 | function SideNav() {
+  10 |
+
+A string literal cannot be used as an imported binding.
+- Did you mean `import { "/employee.svg" as foo }`?
+
+Import trace:
+  Server Component:
+    ./src/app/dashboard/_components/SideNav.jsx
+    ./src/app/dashboard/layout.js
+[00:26:58.493] Server  LOG     ✓ Compiled in 6.9s
+[00:26:58.708] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:27:08.012] Server  ERROR   Each child in a list should have a unique "key" prop.
+
+Check the render method of `SideNav`. See https://react.dev/link/warning-keys for more information.
+[00:27:08.590] Server  ERROR   ⨯ Error: Invalid tag: ./employee.svg
+[00:27:09.644] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:27:11.068] Browser ERROR   Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
+
+Check the render method of `div`.  It was passed a child from SideNav.
+[00:27:11.069] Browser ERROR   uncaughtError: InvalidCharacterError: Failed to execute 'createElement' on 'Document': The tag name provided ('./employee.svg') is not a valid name.
+[00:27:26.834] Server  ERROR   ⨯ ./src/app/dashboard/_components/SideNav.jsx:7:1
+Module not found: Can't resolve 'lucide'
+   5 | import Image from 'next/image'
+   6 | import Link from 'next/link'
+>  7 | import { createIcons, personStanding } from 'lucide';
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 |
+   9 | function SideNav() {
+  10 |
+
+
+
+Import trace:
+  Server Component:
+    ./src/app/dashboard/_components/SideNav.jsx
+    ./src/app/dashboard/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:27:26.838] Server  ERROR   ⨯ ./src/app/dashboard/_components/SideNav.jsx:7:1
+Module not found: Can't resolve 'lucide'
+   5 | import Image from 'next/image'
+   6 | import Link from 'next/link'
+>  7 | import { createIcons, personStanding } from 'lucide';
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 |
+   9 | function SideNav() {
+  10 |
+
+
+
+Import trace:
+  Server Component:
+    ./src/app/dashboard/_components/SideNav.jsx
+    ./src/app/dashboard/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:27:26.848] Server  ERROR   ⨯ ./src/app/dashboard/_components/SideNav.jsx:7:1
+Module not found: Can't resolve 'lucide'
+   5 | import Image from 'next/image'
+   6 | import Link from 'next/link'
+>  7 | import { createIcons, personStanding } from 'lucide';
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 |
+   9 | function SideNav() {
+  10 |
+
+
+
+Import trace:
+  Server Component:
+    ./src/app/dashboard/_components/SideNav.jsx
+    ./src/app/dashboard/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:27:26.852] Server  ERROR   ⨯ ./src/app/dashboard/_components/SideNav.jsx:7:1
+Module not found: Can't resolve 'lucide'
+   5 | import Image from 'next/image'
+   6 | import Link from 'next/link'
+>  7 | import { createIcons, personStanding } from 'lucide';
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 |
+   9 | function SideNav() {
+  10 |
+
+
+
+Import trace:
+  Server Component:
+    ./src/app/dashboard/_components/SideNav.jsx
+    ./src/app/dashboard/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:27:26.855] Server  ERROR   ⨯ ./src/app/dashboard/_components/SideNav.jsx:7:1
+Module not found: Can't resolve 'lucide'
+   5 | import Image from 'next/image'
+   6 | import Link from 'next/link'
+>  7 | import { createIcons, personStanding } from 'lucide';
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 |
+   9 | function SideNav() {
+  10 |
+
+
+
+Import trace:
+  Server Component:
+    ./src/app/dashboard/_components/SideNav.jsx
+    ./src/app/dashboard/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:27:26.858] Server  ERROR   ⨯ ./src/app/dashboard/_components/SideNav.jsx:7:1
+Module not found: Can't resolve 'lucide'
+   5 | import Image from 'next/image'
+   6 | import Link from 'next/link'
+>  7 | import { createIcons, personStanding } from 'lucide';
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 |
+   9 | function SideNav() {
+  10 |
+
+
+
+Import trace:
+  Server Component:
+    ./src/app/dashboard/_components/SideNav.jsx
+    ./src/app/dashboard/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:27:26.865] Server  ERROR   ⨯ ./src/app/dashboard/_components/SideNav.jsx:7:1
+Module not found: Can't resolve 'lucide'
+   5 | import Image from 'next/image'
+   6 | import Link from 'next/link'
+>  7 | import { createIcons, personStanding } from 'lucide';
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 |
+   9 | function SideNav() {
+  10 |
+
+
+
+Import trace:
+  Server Component:
+    ./src/app/dashboard/_components/SideNav.jsx
+    ./src/app/dashboard/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:27:26.873] Server  ERROR   ⨯ ./src/app/dashboard/_components/SideNav.jsx:7:1
+Module not found: Can't resolve 'lucide'
+   5 | import Image from 'next/image'
+   6 | import Link from 'next/link'
+>  7 | import { createIcons, personStanding } from 'lucide';
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 |
+   9 | function SideNav() {
+  10 |
+
+
+
+Import trace:
+  Server Component:
+    ./src/app/dashboard/_components/SideNav.jsx
+    ./src/app/dashboard/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:27:26.881] Server  ERROR   ⨯ ./src/app/dashboard/_components/SideNav.jsx:7:1
+Module not found: Can't resolve 'lucide'
+   5 | import Image from 'next/image'
+   6 | import Link from 'next/link'
+>  7 | import { createIcons, personStanding } from 'lucide';
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 |
+   9 | function SideNav() {
+  10 |
+
+
+
+Import trace:
+  Server Component:
+    ./src/app/dashboard/_components/SideNav.jsx
+    ./src/app/dashboard/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:27:26.882] Server  ERROR   ⨯ ./src/app/dashboard/_components/SideNav.jsx:7:1
+Module not found: Can't resolve 'lucide'
+   5 | import Image from 'next/image'
+   6 | import Link from 'next/link'
+>  7 | import { createIcons, personStanding } from 'lucide';
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 |
+   9 | function SideNav() {
+  10 |
+
+
+
+Import trace:
+  Server Component:
+    ./src/app/dashboard/_components/SideNav.jsx
+    ./src/app/dashboard/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:27:26.886] Server  LOG     ✓ Compiled in 1117ms
+[00:27:27.065] Browser ERROR   ./src/app/dashboard/_components/SideNav.jsx:7:1
+Module not found: Can't resolve 'lucide'
+   5 | import Image from 'next/image'
+   6 | import Link from 'next/link'
+>  7 | import { createIcons, personStanding } from 'lucide';
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   8 |
+   9 | function SideNav() {
+  10 |
+
+Import trace:
+  Server Component:
+    ./src/app/dashboard/_components/SideNav.jsx
+    ./src/app/dashboard/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+[00:28:42.865] Server  ERROR   Each child in a list should have a unique "key" prop.
+
+Check the render method of `SideNav`. See https://react.dev/link/warning-keys for more information.
+[00:28:42.938] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:28:44.208] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:28:45.191] Browser ERROR   Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
+
+Check the render method of `div`.  It was passed a child from SideNav.
+[00:28:45.191] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/dashboard..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.js">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html
+                          lang="en"
+-                         className="light"
+-                         style={{color-scheme:"light"}}
+                        >
+                          ...
+                            <LinkComponent href="/dashboard">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                  ...
+
+[00:28:51.739] Server  LOG     ✓ Compiled in 278ms
+[00:32:15.606] Server  ERROR   Each child in a list should have a unique "key" prop.
+
+Check the render method of `SideNav`. See https://react.dev/link/warning-keys for more information.
+[00:32:15.652] Server  LOG     ✓ Compiled in 7.9s
+[00:32:15.811] Server  ERROR   Each child in a list should have a unique "key" prop.
+
+Check the render method of `SideNav`. See https://react.dev/link/warning-keys for more information.
+[00:32:17.897] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:32:18.224] Browser ERROR   Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
+
+Check the render method of `div`.  It was passed a child from SideNav.
+[00:32:18.224] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/dashboard..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.js">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html
+                          lang="en"
+-                         className="light"
+-                         style={{color-scheme:"light"}}
+                        >
+                          ...
+                            <LinkComponent href="/dashboard">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                  ...
+
+[00:32:54.998] Server  LOG     ✓ Compiled in 925ms
+[00:32:58.057] Server  ERROR   Each child in a list should have a unique "key" prop.
+
+Check the render method of `SideNav`. See https://react.dev/link/warning-keys for more information.
+[00:32:59.596] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:33:00.104] Browser ERROR   Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
+
+Check the render method of `div`.  It was passed a child from SideNav.
+[00:33:00.104] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/dashboard..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.js">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html
+                          lang="en"
+-                         className="light"
+-                         style={{color-scheme:"light"}}
+                        >
+                          ...
+                            <LinkComponent href="/dashboard">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                  ...
+
+[00:33:12.844] Server  ERROR   Each child in a list should have a unique "key" prop.
+
+Check the render method of `SideNav`. See https://react.dev/link/warning-keys for more information.
+[00:33:12.905] Server  LOG     ✓ Compiled in 682ms
+[00:33:13.474] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:33:13.729] Browser ERROR   Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
+
+Check the render method of `div`.  It was passed a child from SideNav.
+[00:33:13.730] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/dashboard..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.js">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html
+                          lang="en"
+-                         className="light"
+-                         style={{color-scheme:"light"}}
+                        >
+                          ...
+                            <LinkComponent href="/dashboard">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                  ...
+
+[00:33:15.436] Server  ERROR   Each child in a list should have a unique "key" prop.
+
+Check the render method of `SideNav`. See https://react.dev/link/warning-keys for more information.
+[00:33:15.793] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:33:16.029] Browser ERROR   Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
+
+Check the render method of `div`.  It was passed a child from SideNav.
+[00:33:16.029] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/dashboard..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.js">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html
+                          lang="en"
+-                         className="light"
+-                         style={{color-scheme:"light"}}
+                        >
+                          ...
+                            <LinkComponent href="/dashboard">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                  ...
+
+[00:44:53.229] Server  LOG     ✓ Finished filesystem cache database compaction in 17.3s
+[00:45:39.826] Server  LOG     ✓ Compiled in 6.2s
+[00:45:49.615] Server  ERROR   Each child in a list should have a unique "key" prop.
+
+Check the render method of `SideNav`. See https://react.dev/link/warning-keys for more information.
+[00:46:12.289] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:46:12.960] Browser ERROR   Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
+
+Check the render method of `div`.  It was passed a child from SideNav.
+[00:46:12.960] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/dashboard..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.js">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html
+                          lang="en"
+-                         className="light"
+-                         style={{color-scheme:"light"}}
+                        >
+                          ...
+                            <LinkComponent href="/dashboard">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                  ...
+
+[00:46:49.092] Server  LOG     ✓ Compiled in 2.1s
+[00:47:10.354] Server  LOG     ✓ Compiled in 210ms
+[00:47:15.473] Server  ERROR   Each child in a list should have a unique "key" prop.
+
+Check the render method of `SideNav`. See https://react.dev/link/warning-keys for more information.
+[00:47:16.990] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:47:17.287] Browser ERROR   Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
+
+Check the render method of `div`.  It was passed a child from SideNav.
+[00:47:17.287] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/dashboard..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.js">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html
+                          lang="en"
+-                         className="light"
+-                         style={{color-scheme:"light"}}
+                        >
+                          ...
+                            <LinkComponent href="/dashboard">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                  ...
+
+[00:47:49.091] Server  LOG     ✓ Compiled in 848ms
+[00:47:52.482] Server  ERROR   Each child in a list should have a unique "key" prop.
+
+Check the render method of `SideNav`. See https://react.dev/link/warning-keys for more information.
+[00:47:53.111] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:47:54.707] Browser ERROR   Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
+
+Check the render method of `div`.  It was passed a child from SideNav.
+[00:47:54.707] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/dashboard..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.js">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html
+                          lang="en"
+-                         className="light"
+-                         style={{color-scheme:"light"}}
+                        >
+                          ...
+                            <LinkComponent href="/dashboard">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                  ...
+
+[00:48:41.386] Server  LOG     ✓ Compiled in 267ms
+[00:49:17.880] Server  LOG     ✓ Compiled in 899ms
+[00:49:19.208] Browser ERROR   uncaughtError: Error: Invalid src prop (https://gravatar.com/avatar/97a3b51942bc6cc51a4e71c4300ee528628070d7788859abd8631f5b1ee52b43?d=blank&size=200) on `next/image`, hostname "gravatar.com" is not configured under images in your `next.config.js`
+See more info: https://nextjs.org/docs/messages/next-image-unconfigured-host
+[00:49:23.007] Server  ERROR   Each child in a list should have a unique "key" prop.
+
+Check the render method of `SideNav`. See https://react.dev/link/warning-keys for more information.
+[00:49:23.067] Server  ERROR   An empty string ("") was passed to the src attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to src instead of an empty string.
+[00:49:24.998] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:49:25.756] Browser ERROR   Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
+
+Check the render method of `div`.  It was passed a child from SideNav.
+[00:49:25.756] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:49:25.756] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:49:25.756] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:49:25.756] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/dashboard..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.js">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html
+                          lang="en"
+-                         className="light"
+-                         style={{color-scheme:"light"}}
+                        >
+                          ...
+                            <LinkComponent href="/dashboard">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                  ...
+
+[00:49:25.756] Browser ERROR   Image is missing required "src" property: <img>
+[00:49:25.756] Browser WARN    Image with src "" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:49:26.972] Browser ERROR   uncaughtError: Error: Invalid src prop (https://gravatar.com/avatar/97a3b51942bc6cc51a4e71c4300ee528628070d7788859abd8631f5b1ee52b43?d=blank&size=200) on `next/image`, hostname "gravatar.com" is not configured under images in your `next.config.js`
+See more info: https://nextjs.org/docs/messages/next-image-unconfigured-host
+[00:49:49.080] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:49:49.116] Server  LOG     ✓ Compiled in 198ms
+[00:49:49.541] Server  ERROR   Each child in a list should have a unique "key" prop.
+
+Check the render method of `SideNav`. See https://react.dev/link/warning-keys for more information.
+[00:49:50.029] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:49:50.938] Browser ERROR   Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
+
+Check the render method of `div`.  It was passed a child from SideNav.
+[00:49:50.938] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/dashboard..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.js">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html
+                          lang="en"
+-                         className="light"
+-                         style={{color-scheme:"light"}}
+                        >
+                          ...
+                            <LinkComponent href="/dashboard">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                  ...
+
+[00:50:00.650] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:50:00.886] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/dashboard..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.js">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html
+                          lang="en"
+-                         className="light"
+-                         style={{color-scheme:"light"}}
+                        >
+                  ...
+
+[00:50:02.698] Server  ERROR   Each child in a list should have a unique "key" prop.
+
+Check the render method of `SideNav`. See https://react.dev/link/warning-keys for more information.
+[00:50:03.036] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:50:03.233] Browser ERROR   Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
+
+Check the render method of `div`.  It was passed a child from SideNav.
+[00:50:03.233] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/dashboard..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.js">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html
+                          lang="en"
+-                         className="light"
+-                         style={{color-scheme:"light"}}
+                        >
+                          ...
+                            <LinkComponent href="/dashboard">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                  ...
+
+[00:50:05.018] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:50:05.100] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/dashboard..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.js">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html
+                          lang="en"
+-                         className="light"
+-                         style={{color-scheme:"light"}}
+                        >
+                  ...
+
+[00:50:06.433] Server  ERROR   Each child in a list should have a unique "key" prop.
+
+Check the render method of `SideNav`. See https://react.dev/link/warning-keys for more information.
+[00:50:06.784] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:50:06.937] Browser ERROR   Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
+
+Check the render method of `div`.  It was passed a child from SideNav.
+[00:50:06.937] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/dashboard..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.js">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html
+                          lang="en"
+-                         className="light"
+-                         style={{color-scheme:"light"}}
+                        >
+                          ...
+                            <LinkComponent href="/dashboard">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                            <LinkComponent href="/dashboard...">
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <h2
++                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary \r\..."}
+-                                 className={"flex items-center gap-3 text-md p-4 text-slate-500 hover:bg-primary    ..."}
+                                >
+                  ...
+

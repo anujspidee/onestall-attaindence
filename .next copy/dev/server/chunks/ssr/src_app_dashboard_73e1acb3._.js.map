@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 10, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/drsan/attaindence-app/src/app/dashboard/layout.js"],"sourcesContent":["import React from 'react'\r\nimport SideNav from './_components/SideNav'\r\n\r\nfunction layout({children}) {\r\n  return (\r\n    <div>\r\n\r\n        <div className='w-64 fixed  md:block'>\r\n            <SideNav/>\r\n        </div>\r\n\r\n        <div className='md:ml-64'>\r\n            \r\n        {children}\r\n        </div>\r\n        \r\n    </div>\r\n  )\r\n}\r\n\r\nexport default layout"],"names":[],"mappings":";;;;;AAAA;AACA;;;;AAEA,SAAS,OAAO,EAAC,QAAQ,EAAC;IACxB,qBACE,8OAAC;;0BAEG,8OAAC;gBAAI,WAAU;0BACX,cAAA,8OAAC,6JAAO;;;;;;;;;;0BAGZ,8OAAC;gBAAI,WAAU;0BAEd;;;;;;;;;;;;AAKT;uCAEe"}}]
+}
